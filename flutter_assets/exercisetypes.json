@@ -1,0 +1,33 @@
+{
+    "success": true,
+    "data": [
+        {
+            "name": "STRENGTH",
+            "imageUrl": "https://cdn.exercisedb.dev/exercisetypes/strength.webp"
+        },
+        {
+            "name": "CARDIO",
+            "imageUrl": "https://cdn.exercisedb.dev/exercisetypes/cardio.webp"
+        },
+        {
+            "name": "PLYOMETRICS",
+            "imageUrl": "https://cdn.exercisedb.dev/exercisetypes/plyometrics.webp"
+        },
+        {
+            "name": "STRETCHING",
+            "imageUrl": "https://cdn.exercisedb.dev/exercisetypes/stretching.webp"
+        },
+        {
+            "name": "WEIGHTLIFTING",
+            "imageUrl": "https://cdn.exercisedb.dev/exercisetypes/weightlifting.webp"
+        },
+        {
+            "name": "YOGA",
+            "imageUrl": "https://cdn.exercisedb.dev/exercisetypes/yoga.webp"
+        },
+        {
+            "name": "AEROBIC",
+            "imageUrl": "https://cdn.exercisedb.dev/exercisetypes/aerobic.webp"
+        }
+    ]
+}
